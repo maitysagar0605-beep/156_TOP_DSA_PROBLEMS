@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sagar Maity — Top 155 FAANG LeetCode DSA Showcase &amp; Telemetry</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23111111'/><text x='50' y='68' font-size='58' font-family='monospace' font-weight='bold' fill='%23ffcc00' text-anchor='middle'>S</text></svg>">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="brand">
+        <div>
+            <div class="brand-title">SAGAR MAITY &bull; TOP 158 FAANG DSA SHOWCASE</div>
+            <div class="brand-sub">github.com/maitysagar0605-beep &bull; LEETCODE PATTERNS + OPTIMAL SOLUTIONS</div>
+        </div>
+    </div>
+    <div class="telemetry-strip">
+        <div class="stat-pill">Solved: <strong id="solved-counter">118 / 158</strong></div>
+        <input type="file" id="import-json-input" accept=".json" hidden>
+        <button class="btn" id="import-json-btn">Import JSON</button>
+        <button class="btn btn-gold" id="export-json-btn">Export Telemetry JSON</button>
+    </div>
+</header>
+
+<div class="controls-bar">
+    <div class="search-group">
+        <input type="text" id="search-input" placeholder="Search by LeetCode #, title, pattern, or FAANG company (e.g. Google, Meta, Amazon)...">
+        <select id="pattern-select">
+            <option value="ALL">All Patterns (158)</option>
+        </select>
+        <select id="status-select">
+            <option value="ALL">Status: All</option>
+            <option value="SOLVED">Solved Only</option>
+            <option value="UNSOLVED">Unsolved Only</option>
+        </select>
+    </div>
+    <div class="diff-filters">
+        <button class="btn diff-btn active" data-diff="ALL">All</button>
+        <button class="btn diff-btn" data-diff="Easy">Easy</button>
+        <button class="btn diff-btn" data-diff="Medium">Medium</button>
+        <button class="btn diff-btn" data-diff="Hard">Hard</button>
+    </div>
+</div>
+
+<div class="workspace">
+    <aside class="problem-list-pane" id="problem-list"></aside>
+
+    <main class="detail-pane">
+        <section class="description-col" id="problem-detail"></section>
+        <section class="code-col">
+            <div class="editor-toolbar">
+                <div class="lang-tabs">
+                    <button class="lang-tab active" data-lang="cpp">C++20 (Optimal)</button>
+                    <button class="lang-tab" data-lang="py">Python 3</button>
+                    <button class="lang-tab" data-lang="js">JavaScript (ES6)</button>
+                </div>
+                <div class="toolbar-actions">
+                    <span class="code-status-tag" id="code-status-tag"></span>
+                    <button class="btn" id="copy-code-btn">Copy Solution</button>
+                </div>
+            </div>
+            <pre class="solution-code" id="code-viewer"></pre>
+        </section>
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
